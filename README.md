@@ -4,9 +4,7 @@
 🚀 Passionate about building websites, analyzing data, and learning new technologies.
 
 ## 🛠️ Skills
-## 🛠️ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,python,numpy,pandas,sql,git,github,vscode,react" />
 ### Front-End
 - HTML
 - CSS
@@ -26,6 +24,10 @@
 - VS Code
 - colab
 - jupiter
+
+## 🛠️ Tech Stack
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,python,numpy,pandas,sql,git,github,vscode,react" />
 
 ## 🚀 Projects
 
