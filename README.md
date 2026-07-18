@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Radwa Ashraf 👋
 
-<!--
-**Radwaashraf4/Radwaashraf4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Front-End Developer | Data Analysis Enthusiast  
+🚀 Passionate about building websites, analyzing data, and learning new technologies.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Front-End
+- HTML
+- CSS
+- Bootstrap
+- JavaScript
+- React (Learning)
+
+### Data & Programming
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- SQL
+
+### Tools
+- Git & GitHub
+- VS Code
+- colab
+- jupiter
+
+## 🚀 Projects
+
+### 🌐 HubHire
+A recruitment website built using HTML, CSS, Bootstrap and JavaScript.
+
+🔗 Live Demo:
+https://radwaashraf4.github.io/HubHire/
+
+---
+
+### 👟 Adidas Landing Page
+A responsive Adidas landing page built with HTML, CSS and Bootstrap.
+
+🔗 Live Demo:
+https://radwaashraf4.github.io/adidas-landing-page/
+---
+
+### 🎓 Online Coaching
+A responsive educational website design.
+
+🔗 Live Demo:
+https://radwaashraf4.github.io/onlinecoaching/
+---
+
+### 🎮 Forest Game
+A Python-based game project.
+
+---
+
+## 📚 Currently Learning
+
+- React.js
+- Advanced JavaScript
+- Data Analysis Projects
+- Full Stack Development
+
+## 📫 Connect With Me
+
+GitHub:
+https://github.com/Radwaashraf4
