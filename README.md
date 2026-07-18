@@ -1,10 +1,12 @@
 # Hi, I'm Radwa Ashraf 👋
-
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=000000&width=600&lines=Front-End+Developer;Data+Analysis+Enthusiast;Always+Learning+New+Technologies" />
 💻 Front-End Developer | Data Analysis Enthusiast  
 🚀 Passionate about building websites, analyzing data, and learning new technologies.
 
 ## 🛠️ Skills
+## 🛠️ Tech Stack
 
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,python,numpy,pandas,sql,git,github,vscode,react" />
 ### Front-End
 - HTML
 - CSS
