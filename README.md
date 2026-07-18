@@ -39,7 +39,9 @@ https://radwaashraf4.github.io/HubHire/
 A responsive Adidas landing page built with HTML, CSS and Bootstrap.
 
 🔗 Live Demo:
+
 https://radwaashraf4.github.io/adidas-landing-page/
+
 ---
 
 ### 🎓 Online Coaching
@@ -47,6 +49,7 @@ A responsive educational website design.
 
 🔗 Live Demo:
 https://radwaashraf4.github.io/onlinecoaching/
+
 ---
 
 ### 🎮 Forest Game
